@@ -6,4 +6,6 @@ while x<30:
     x=1+x
 else:
     print("acabou :<")
+    print("terminou :<")
+
     
